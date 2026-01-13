@@ -1,0 +1,267 @@
+[
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.UsersController",
+    "Method": "Create",
+    "RelativePath": "admin/users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Admin.UsersController\u002BCreateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Staff.AuthController",
+    "Method": "Login",
+    "RelativePath": "auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Staff.AuthController\u002BLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Customer.CustomerOrdersController",
+    "Method": "Create",
+    "RelativePath": "customer/orders",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Customer.CustomerOrdersController\u002BCreateOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Customer.CustomerOrdersController",
+    "Method": "Get",
+    "RelativePath": "customer/orders/{orderId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Kitchen.KitchenController",
+    "Method": "UpdateItemStatus",
+    "RelativePath": "kitchen/order-items/{orderItemId}/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderItemId",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Kitchen.KitchenController\u002BUpdateKitchenStatusRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Kitchen.KitchenController",
+    "Method": "Queue",
+    "RelativePath": "kitchen/queue",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "storeId",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Public.PublicController",
+    "Method": "Menu",
+    "RelativePath": "public/menu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "storeId",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Public.ReservationsController",
+    "Method": "Create",
+    "RelativePath": "public/reservations",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Public.ReservationsController\u002BCreateReservationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Public.PublicController",
+    "Method": "StoreInfo",
+    "RelativePath": "public/store-info",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "storeId",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Qr.QrController",
+    "Method": "Verify",
+    "RelativePath": "qr/verify",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "storeCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "tableCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "exp",
+        "Type": "System.Int64",
+        "IsRequired": false
+      },
+      {
+        "Name": "sigHex",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Staff.ManagerOrdersController",
+    "Method": "Confirm",
+    "RelativePath": "staff/orders/{orderId}/confirm",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Staff.ManagerOrdersController",
+    "Method": "Pending",
+    "RelativePath": "staff/orders/pending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "storeId",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Staff.TablesController",
+    "Method": "List",
+    "RelativePath": "staff/tables",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "storeId",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Staff.TablesController",
+    "Method": "UpdateStatus",
+    "RelativePath": "staff/tables/{tableId}/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tableId",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Staff.TablesController\u002BUpdateTableStatusRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Customer.TableSessionsController",
+    "Method": "Create",
+    "RelativePath": "table-sessions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Customer.TableSessionsController\u002BCreateTableSessionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

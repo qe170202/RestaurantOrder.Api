@@ -1,0 +1,650 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\tesst\\RestaurantOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\infrastructure\\persistence\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\infrastructure\\persistence\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\infrastructure\\persistence\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\infrastructure\\persistence\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\admin\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\admin\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\staff\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\staff\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\staff\\tablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\staff\\tablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\kitchen\\kitchencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\kitchen\\kitchencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\staff\\managerorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\staff\\managerorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\customer\\customerorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\customer\\customerorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\customer\\tablesessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\customer\\tablesessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\qr\\qrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\qr\\qrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\public\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\public\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\application\\security\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\application\\security\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\controllers\\public\\publiccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\controllers\\public\\publiccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\application\\security\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\application\\security\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\kitchenticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\kitchenticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\tableqr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\tableqr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\printjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\printjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\tablesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\tablesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\domain\\entities\\wifitoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\domain\\entities\\wifitoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|e:\\tesst\\restaurantorder\\restaurantorder.api\\restaurantorder.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{640D45FB-0D4E-4C86-B0F4-74719303BD8F}|RestaurantOrder.Api\\RestaurantOrder.Api.csproj|solutionrelative:restaurantorder.api\\restaurantorder.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 188,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1a46fd64-28d5-434c-8eb3-17a02d419b53}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:44:44.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Program.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Program.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:38:22.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Infrastructure\\Persistence\\SeedData.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Infrastructure\\Persistence\\SeedData.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Infrastructure\\Persistence\\SeedData.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Infrastructure\\Persistence\\SeedData.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:36:57.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAcwL4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:44:03.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\User.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:42:39.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Staff\\AuthController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Staff\\AuthController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Staff\\AuthController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Staff\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:29:35.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TablesController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Staff\\TablesController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Staff\\TablesController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Staff\\TablesController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Staff\\TablesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:28:59.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Admin\\UsersController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Admin\\UsersController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Admin\\UsersController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Admin\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:30:23.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Role.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Role.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Role.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:42:50.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KitchenController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Kitchen\\KitchenController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Kitchen\\KitchenController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Kitchen\\KitchenController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Kitchen\\KitchenController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:27:39.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManagerOrdersController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Staff\\ManagerOrdersController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Staff\\ManagerOrdersController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Staff\\ManagerOrdersController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Staff\\ManagerOrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:27:13.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerOrdersController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Customer\\CustomerOrdersController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Customer\\CustomerOrdersController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Customer\\CustomerOrdersController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Customer\\CustomerOrdersController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:26:31.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TableSessionsController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Customer\\TableSessionsController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Customer\\TableSessionsController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Customer\\TableSessionsController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Customer\\TableSessionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:25:55.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QrController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Qr\\QrController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Qr\\QrController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Qr\\QrController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Qr\\QrController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:25:28.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Public\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Public\\ReservationsController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Public\\ReservationsController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Public\\ReservationsController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:24:52.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClaimsExtensions.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Application\\Security\\ClaimsExtensions.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Application\\Security\\ClaimsExtensions.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Application\\Security\\ClaimsExtensions.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Application\\Security\\ClaimsExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:23:58.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PublicController.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Public\\PublicController.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Controllers\\Public\\PublicController.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Controllers\\Public\\PublicController.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Controllers\\Public\\PublicController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:21:52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\UserRole.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\UserRole.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:43:40.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Application\\Security\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Application\\Security\\JwtTokenService.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Application\\Security\\JwtTokenService.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Application\\Security\\JwtTokenService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:36.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Bill.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Bill.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Bill.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Bill.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvwoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:41:18.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\MenuItem.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\MenuItem.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\MenuItem.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\MenuItem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:41:09.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Order.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:41:33.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Store.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Store.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Store.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Store.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Store.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:39:51.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:41:43.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Payment.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:42:03.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "KitchenTicket.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\KitchenTicket.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\KitchenTicket.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\KitchenTicket.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\KitchenTicket.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA1wAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:41:54.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Permission.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Permission.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Permission.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:43:29.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RolePermission.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\RolePermission.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\RolePermission.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\RolePermission.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\RolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:43:24.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TableQr.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\TableQr.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\TableQr.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\TableQr.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\TableQr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:40:16.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\Reservation.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\Reservation.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:42:29.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PrintJob.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\PrintJob.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\PrintJob.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\PrintJob.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\PrintJob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:42:11.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MenuCategory.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\MenuCategory.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\MenuCategory.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\MenuCategory.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\MenuCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:40:59.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TableSession.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\TableSession.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\TableSession.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\TableSession.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\TableSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:40:47.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WifiToken.cs",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\WifiToken.cs",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\Domain\\Entities\\WifiToken.cs",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\Domain\\Entities\\WifiToken.cs",
+              "RelativeToolTip": "RestaurantOrder.Api\\Domain\\Entities\\WifiToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:40:32.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\appsettings.json",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\appsettings.json",
+              "RelativeToolTip": "RestaurantOrder.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-13T03:31:17.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RestaurantOrder.Api.csproj",
+              "DocumentMoniker": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\RestaurantOrder.Api.csproj",
+              "RelativeDocumentMoniker": "RestaurantOrder.Api\\RestaurantOrder.Api.csproj",
+              "ToolTip": "E:\\tesst\\RestaurantOrder\\RestaurantOrder.Api\\RestaurantOrder.Api.csproj",
+              "RelativeToolTip": "RestaurantOrder.Api\\RestaurantOrder.Api.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-13T03:18:15.731Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
