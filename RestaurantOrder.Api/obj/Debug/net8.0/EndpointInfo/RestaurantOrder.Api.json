@@ -2,7 +2,7 @@
   "openapi": "3.0.1",
   "info": {
     "title": "RestaurantOrder.Api",
-    "version": "1.0"
+    "version": "v1"
   },
   "paths": {
     "/auth/login": {
@@ -609,6 +609,19 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Nhập: Bearer {token}",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

@@ -752,6 +752,17 @@ namespace RestaurantOrder.Api.Migrations
                         .IsUnique();
 
                     b.ToTable("Users", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1L,
+                            CreatedAt = new DateTime(2026, 1, 13, 9, 2, 27, 154, DateTimeKind.Utc).AddTicks(7904),
+                            Name = "Default Admin",
+                            PasswordHash = "PBKDF2$100000$JGBR6DRvJ2uhkeWO2TKtJg==$piOj047Fcl6ex36J0shv+6PRZA41bSiHOfLLalpJgiw=",
+                            Status = "ACTIVE",
+                            Username = "admin"
+                        });
                 });
 
             modelBuilder.Entity("RestaurantOrder.Api.Domain.Entities.UserRole", b =>
@@ -767,6 +778,13 @@ namespace RestaurantOrder.Api.Migrations
                     b.HasIndex("RoleId");
 
                     b.ToTable("UserRoles", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            UserId = 1L,
+                            RoleId = 1L
+                        });
                 });
 
             modelBuilder.Entity("RestaurantOrder.Api.Domain.Entities.WifiToken", b =>

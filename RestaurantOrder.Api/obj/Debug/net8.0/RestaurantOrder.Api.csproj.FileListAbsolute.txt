@@ -137,3 +137,5 @@ E:\tesst\RestaurantOrder\RestaurantOrder.Api\obj\Debug\net8.0\refint\RestaurantO
 E:\tesst\RestaurantOrder\RestaurantOrder.Api\obj\Debug\net8.0\RestaurantOrder.Api.pdb
 E:\tesst\RestaurantOrder\RestaurantOrder.Api\obj\Debug\net8.0\RestaurantOrder.Api.genruntimeconfig.cache
 E:\tesst\RestaurantOrder\RestaurantOrder.Api\obj\Debug\net8.0\ref\RestaurantOrder.Api.dll
+E:\tesst\RestaurantOrder\RestaurantOrder.Api\obj\Debug\net8.0\RestaurantOrder.Api.sourcelink.json
+E:\tesst\RestaurantOrder\RestaurantOrder.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

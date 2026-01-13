@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using RestaurantOrder.Api.Domain.Entities;
 using RestaurantOrder.Api.Domain.Enums;
-
+using RestaurantOrder.Api.Application.Security;
 namespace RestaurantOrder.Api.Infrastructure.Persistence;
 
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
@@ -351,5 +351,27 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
                 CreatedAt = new DateTime(2026, 01, 01, 0, 0, 0, DateTimeKind.Utc)
             }
         );
+
+      
+
+        // Seed admin user
+        var adminUser = new User
+        {
+            Id = 1,
+            StoreId = null,
+            Name = "Default Admin",
+            Username = "admin",
+            PasswordHash = new PasswordHasher().Hash("Admin@123"), // Replace with your PasswordHasher logic
+            Status = "ACTIVE",
+            CreatedByUserId = null // System-created
+        };
+        model.Entity<User>().HasData(adminUser);
+
+        // Assign ADMIN role to admin user
+        model.Entity<UserRole>().HasData(new UserRole
+        {
+            UserId = adminUser.Id,
+            RoleId = 1
+        });
     }
 }
