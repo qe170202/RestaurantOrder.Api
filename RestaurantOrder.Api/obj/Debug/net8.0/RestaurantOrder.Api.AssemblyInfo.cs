@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestaurantOrder.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4395805bb40e0d10cc5e5936aa9aa9072d77945b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af66695a03689bb2fb2d64a71062bebf54e633b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestaurantOrder.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestaurantOrder.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

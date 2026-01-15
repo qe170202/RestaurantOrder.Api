@@ -6,7 +6,19 @@ using RestaurantOrder.Api.Application.Security;
 using RestaurantOrder.Api.Infrastructure.Persistence;
 using System.Text;
 using Microsoft.OpenApi.Models;
+
 var builder = WebApplication.CreateBuilder(args);
+
+// Đăng ký CORS, cho phép mọi origin, method, header (có thể chỉnh sửa cho phù hợp)
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAll", policy =>
+    {
+        policy.AllowAnyOrigin()
+              .AllowAnyMethod()
+              .AllowAnyHeader();
+    });
+});
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
@@ -17,7 +29,7 @@ builder.Services.AddSwaggerGen(c =>
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Name = "Authorization",
-        Type = SecuritySchemeType.Http,
+        Type = SecuritySchemeType.Http, 
         Scheme = "bearer",
         BearerFormat = "JWT",
         In = ParameterLocation.Header,
@@ -69,6 +81,9 @@ var app = builder.Build();
 
 app.UseSwagger();
 app.UseSwaggerUI();
+
+// Thêm dòng này để bật CORS cho toàn bộ API
+app.UseCors("AllowAll");
 
 app.UseAuthentication();
 app.UseAuthorization();

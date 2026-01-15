@@ -1,5 +1,110 @@
 [
   {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController",
+    "Method": "GetCategoriesWithItems",
+    "RelativePath": "admin/menu/categories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController",
+    "Method": "CreateCategory",
+    "RelativePath": "admin/menu/categories",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController\u002BCreateCategoryRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController",
+    "Method": "UpdateCategory",
+    "RelativePath": "admin/menu/categories/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController\u002BUpdateCategoryRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController",
+    "Method": "CreateItem",
+    "RelativePath": "admin/menu/items",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController\u002BCreateMenuItemRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController",
+    "Method": "UpdateItem",
+    "RelativePath": "admin/menu/items/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController\u002BUpdateMenuItemRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.AdminMenuController",
+    "Method": "GetItemById",
+    "RelativePath": "admin/menu/items/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "categoryId",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "RestaurantOrder.Api.Controllers.Admin.UsersController",
     "Method": "Create",
     "RelativePath": "admin/users",
@@ -10,6 +115,37 @@
       {
         "Name": "req",
         "Type": "RestaurantOrder.Api.Controllers.Admin.UsersController\u002BCreateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.UsersController",
+    "Method": "GetAll",
+    "RelativePath": "admin/users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RestaurantOrder.Api.Controllers.Admin.UsersController",
+    "Method": "Update",
+    "RelativePath": "admin/users/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "RestaurantOrder.Api.Controllers.Admin.UsersController\u002BUpdateUserRequest",
         "IsRequired": true
       }
     ],
